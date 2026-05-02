@@ -15,11 +15,11 @@ public partial class MainPage : ContentPage
             _ = double.TryParse(txtValorEtanol.Text, out double etanol);
             _ = double.TryParse(txtValorGasolina.Text, out double gasolina);
 
-            string msg = "Compensa mais usar Etanol.";
+            string msg = "Compensa mais usar Gasolina.";
 
             if (etanol <= (gasolina * 0.7))
             {
-                msg = "Compensa mais usar Gasolina.";
+                msg = "Compensa mais usar Etanol.";
             }
 
             DisplayAlertAsync("Resultado", msg, "OK");
